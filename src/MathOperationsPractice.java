@@ -86,13 +86,33 @@ public class MathOperationsPractice {
             // Latihan 4: Berlatih ekspresi matematika yang kompleks
             // - Hitung jarak menggunakan rumus: jarak = kecepatan * waktu
             // Gunakan kecepatan = 65.5 km/jam dan waktu = 2.75 jam
-
+                double kecepatan = 65.5; // km/jam
+                double waktu = 2.75; //jam
+                double jarak = kecepatan * waktu;
+                System.out.println(" Menghitung Jarak");
+                System.out.println("jarak tempuh adalah: " + jarak + "km" );
             // - Hitung bunga majemuk menggunakan rumus sederhana: jumlah = pokok * (1 + suku_bunga) ^ waktu
             // Gunakan Math.pow() untuk perpangkatan
+                double pokok = 1000.0;
+                double suku_bunga = 0.05;
+                int waktuTahun = 3;
+                double jumlah = pokok * Math.pow((1 + suku_bunga), waktuTahun);
+                System.out.println("Menghitung Bunga Majemuk");
+                System.out.println("Jumlah total setelah" + waktuTahun + " tahun adalah: Rp" + jumlah);
             // pokok = 1000, suku_bunga = 0.05 (5%), waktu = 3 tahun
 
             // - Hitung rata-rata dari lima nilai ujian: 85, 92, 78, 96, 88
+                double nilaiA = 85.0;
+                double nilaiB = 92.0;
+                double nilaiC = 78.0;
+                double nilaiD = 96.0;
+                double nilaiE = 88.0;
 
+                double nilaiTotal = nilaiA + nilaiB + nilaiC + nilaiD + nilaiE;
+                double rataRata = nilaiTotal / 5;
+                System.out.println("Menghitung Rata - rata");
+                System.out.println("Rata - rata nilai ujian adalah: " + rataRata);
             // - Print semua hasil dengan format yang proper (pertimbangkan menggunakan String.format())
+
         }
     }
